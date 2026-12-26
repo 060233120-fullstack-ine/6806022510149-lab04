@@ -14,8 +14,7 @@
 //
 // CP3 ใส่ <AddForm /> เหนือบรรทัดสรุป แล้วเขียน mutation ใน AddForm.tsx และ EquipmentRow.tsx
 
-import { useEffect, useState } from "react";
-import type { Equipment } from "./types";
+
 
 import { getItems } from "./api";
 import { listAvailable } from "./domain/borrowRules";
